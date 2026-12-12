@@ -1,0 +1,6 @@
+{
+  "name": "IsoForest Lab",
+  "description": "Interactive anomaly detection workbench powered by Isolation Forest with real-time Plotly.js visualizations, CSV upload, and Flask/scikit-learn deployment support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
